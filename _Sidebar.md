@@ -1,10 +1,5 @@
 # Documentation Home
 * 👋 [Welcome](Home)
-* [Project Architecture](Project-Architecture)
-  * [Redis Module](Architecture:-Redis-Module)
-  * [MongoDB Module](Architecture:-MongoDB-Module)
-  * [MySQL Module](Architecture:-MySQL-Module)
-  * [Root Module](Architecture:-Root-Module)
 * [Technical Patterns](Technical-Reference)
 * [User Manual](User-manual)
 * 📚 [Books](📚-Books)
