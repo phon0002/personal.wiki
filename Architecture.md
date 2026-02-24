@@ -19,7 +19,7 @@
   Authentication, Authorization, Secrets Management, Token Mgmt, [Secure Service-to-Service Communication](Pattern-Inter-Process-Communication)
 
 - **Deployment**  
-  Release strategies,[Shared-Deployment Monorepo](Pattern-Shared-Deployment-Monorepo) [Monorepo Deployment](Pattern-Monorepo-Deployment),  [Multi-Deployment per Repo](Pattern-Multi-Deployment-Per-Repo), [Service Template](Pattern-Service-Template), Feature Flags, Configuration Management, Rollback Strategies, environment promotion
+  Release strategies,[Shared-Deployment Monorepo](Pattern-Shared-Deployment-Monorepo) [Monorepo Deployment](Pattern-Monorepo-Deployment),  [Multi-Deployment per Repo](Pattern-Multi-Deployment-Per-Repo), [Service Template](Pattern-Service-Template), [Feature Flags](Pattern-Feature-Flags), Configuration Management, Rollback Strategies, environment promotion
 
 - **Observability**
   Logging, Metrics, Tracing, Alert
