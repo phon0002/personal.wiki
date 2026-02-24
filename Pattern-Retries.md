@@ -18,11 +18,6 @@ Reliability / Resilience / Error Handling
 - Message processing in queues (SQS, Kafka, RabbitMQ)
 - Any operation that may fail temporarily and is **idempotent**
 
-## 📍 Known Usage
-- retail-bff
-- loyalty-service
-.. more
-
 ## 💡 Solution
 - Retry failed operations automatically using a **controlled backoff strategy**.
 - Limit retries with **max attempts** and/or **timeouts**.
