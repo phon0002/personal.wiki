@@ -6,7 +6,7 @@ This is a living knowledge base documenting my experience, projects, architectur
 **Name:** La Phonthipsavath  
 **Role:** Software Engineer / Platform Engineer  
 **Experience:** 15+ years  
-**Primary Stack:** Java, Spring Boot, Node.js, APIs, Distributed Systems
+**Primary Stack:** Java, Spring Boot, Node.js/NestJs, APIs, Distributed Systems
 
 I specialize in designing, building, and maintaining scalable backend and platform systems with a focus on reliability, performance, and clean architecture.
 
