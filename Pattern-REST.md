@@ -37,11 +37,6 @@ Avoid this pattern when:
 - Internal service-to-service APIs
 - Platform-managed REST endpoints
 
-Examples:
-- Profile Service
-- Loyalty Service
-- Retail BFF
-
 ## 💡 Solution
 Design APIs around **resources**, identified by URLs, and manipulate them using **standard HTTP methods**.
 
