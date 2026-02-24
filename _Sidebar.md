@@ -1,5 +1,6 @@
 # Documentation Home
 * 👋 [Welcome](Home)
+* 🏛️ [Architecture](Architecture)
 * [Technical Patterns](Technical-Reference)
 * [User Manual](User-manual)
 * 📚 [Books](📚-Books)
