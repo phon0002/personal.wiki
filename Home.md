@@ -58,8 +58,6 @@ I specialize in designing, building, and maintaining scalable backend and platfo
 
 ### Resources
 - [Books](📚-Books)
-- Courses
-- Experiments
 
 ---
 
@@ -74,5 +72,3 @@ I specialize in designing, building, and maintaining scalable backend and platfo
 _Last updated: 2025-12-25_
 
 * [Welcome](Home)
-* [Technical Docs](Technical-documentation)
-* [User Manual](User-manual)
