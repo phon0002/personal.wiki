@@ -7,6 +7,7 @@ The focus is on principles, decision-making, and long-term thinking, not just to
 - [Designing Data Intensive - Marting Kleppman](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/)
 - Clean Code — Robert C. Martin
 - Clean Architecture — Robert C. Martin
+- Domain-Driven Design — Eric Evans
 
 **Key Takeaways**
 - Trade-offs between consistency, availability, and partition tolerance 
@@ -29,9 +30,7 @@ The focus is on principles, decision-making, and long-term thinking, not just to
 ## 🧘 Mindset & Learning
 
 ## 📌 Reading Queue
-- Domain-Driven Design — Eric Evans
 - Release It! — Michael T. Nygard
-- Building Microservices — Sam Newman
 - Staff Engineer — Will Larson
 
 ---
